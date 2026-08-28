@@ -1,0 +1,26 @@
+# Gradle / build output
+build/
+.gradle/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Fabric Loom generated
+.run/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local cache / runtime data
+beautify_bedrock_friend/

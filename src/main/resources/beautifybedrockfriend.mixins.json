@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.beautify.bedrock.friend.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractClientPlayerMixin",
+    "AvatarRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
